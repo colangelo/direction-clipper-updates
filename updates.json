@@ -1,0 +1,269 @@
+{
+  "addons": {
+    "direction-clipper@a-layer.io": {
+      "updates": [
+        {
+          "version": "0.6.3",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.6.3.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.0",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.1",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.2",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.2.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.3",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.3.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.4",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.4.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.5",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.5.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.6",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.6.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.7",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.7.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.8",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.8.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.13",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.13.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.14",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.14.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.17",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.17.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.18",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.18.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.19",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.19.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.7.20",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.7.20.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.8.0",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.8.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.8.1",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.8.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.9.0",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.9.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.9.1",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.9.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.9.2",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.9.2.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.9.6",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.9.6.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.9.7",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.9.7.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.0",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.1",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.2",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.2.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.3",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.3.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.4",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.4.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "0.10.5",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/direction_clipper-0.10.5.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
