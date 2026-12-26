@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "ditabs@a-layer.io": {
+      "updates": [
+        {
+          "version": "0.1.1",
+          "update_link": "https://raw.githubusercontent.com/colangelo/direction-clipper-updates/main/ditabs/ditabs-0.1.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
